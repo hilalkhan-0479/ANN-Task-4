@@ -1,0 +1,9 @@
+Group,Experiment,Activation,Optimizer,Loss,Accuracy,Precision,Recall,F1
+Activation,Act_relu,relu,adam,binary_crossentropy,1.0,1.0,1.0,1.0
+Activation,Act_tanh,tanh,adam,binary_crossentropy,0.9963,0.9919,1.0,0.9959
+Activation,Act_sigmoid,sigmoid,adam,binary_crossentropy,0.9852,0.9683,1.0,0.9839
+Loss,Loss_binary_crossentropy,relu,adam,binary_crossentropy,1.0,1.0,1.0,1.0
+Loss,Loss_mse,relu,adam,mse,1.0,1.0,1.0,1.0
+Optimizer,Opt_SGD,relu,SGD,binary_crossentropy,0.9852,0.9683,1.0,0.9839
+Optimizer,Opt_RMSprop,relu,RMSprop,binary_crossentropy,1.0,1.0,1.0,1.0
+Optimizer,Opt_Adam,relu,Adam,binary_crossentropy,1.0,1.0,1.0,1.0
